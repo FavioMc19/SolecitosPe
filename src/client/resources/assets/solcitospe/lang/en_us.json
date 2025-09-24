@@ -1,0 +1,12 @@
+{
+  "itemGroup.tralalero_tab": "Solcitospe Items",
+
+  "block.solcitospe.cash_register": "Cash Register",
+
+  "item.solcitospe.coin_0": "Copper Coin",
+  "item.solcitospe.coin_1": "Iron Coin",
+  "item.solcitospe.coin_2": "Emerald Coin",
+  "item.solcitospe.coin_3": "Diamond Coin",
+
+  "gui.solcitospe.cash_register.title": "Cash Register"
+}

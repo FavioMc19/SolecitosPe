@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "solcitospe",
+  "version": "${version}",
+  "name": "SolcitosPe",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/solcitospe/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.kokoricraft.solcitospe.client.SolcitospeDataGenerator"
+    ],
+    "client": [
+      "net.kokoricraft.solcitospe.client.SolcitospeClient"
+    ],
+    "main": [
+      "net.kokoricraft.solcitospe.Solcitospe"
+    ]
+  },
+  "mixins": [
+    "solcitospe.mixins.json",
+    {
+      "config": "solcitospe.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
