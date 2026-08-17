@@ -1,0 +1,12 @@
+{
+  "itemGroup.solecitospe_tab": "SolecitosPe Items",
+
+  "block.solecitospe.cash_register": "Cash Register",
+
+  "item.solecitospe.coin_0": "Copper Coin",
+  "item.solecitospe.coin_1": "Iron Coin",
+  "item.solecitospe.coin_2": "Emerald Coin",
+  "item.solecitospe.coin_3": "Diamond Coin",
+
+  "gui.solecitospe.cash_register.title": "Cash Register"
+}

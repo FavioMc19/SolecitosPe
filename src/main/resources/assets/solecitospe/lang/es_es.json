@@ -1,0 +1,12 @@
+{
+  "itemGroup.solecitospe_tab": "Artículos SolecitosPe",
+
+  "block.solecitospe.cash_register": "Caja Registradora",
+
+  "item.solecitospe.coin_0": "Moneda de Bronce",
+  "item.solecitospe.coin_1": "Moneda de Hierro",
+  "item.solecitospe.coin_2": "Moneda de Esmeralda",
+  "item.solecitospe.coin_3": "Moneda de Diamante",
+
+  "gui.solecitospe.cash_register.title": "Caja Registradora"
+}

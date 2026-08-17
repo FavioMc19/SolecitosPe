@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.nexarys.solecitospe.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "solecitospe.refmap.json",
+  "mixins": [
+    "PlayerMixin"
+  ],
+  "client": [
+    "InventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

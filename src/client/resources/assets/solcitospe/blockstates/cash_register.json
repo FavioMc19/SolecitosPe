@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "solcitospe:block/cash_register" },
-    "facing=south": { "model": "solcitospe:block/cash_register", "y": 180 },
-    "facing=west":  { "model": "solcitospe:block/cash_register", "y": 270 },
-    "facing=east":  { "model": "solcitospe:block/cash_register", "y": 90 }
-  }
-}
